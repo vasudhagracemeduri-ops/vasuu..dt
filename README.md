@@ -1,4 +1,4 @@
-# vasuu..dt# Student Portfolio
+#Student Portfolio
 
 ## About
 I am learning Python, web development, Git, and technical documentation.
